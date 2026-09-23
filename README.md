@@ -386,7 +386,7 @@ docker push h2x0/dbd-predictor:latest
 **Model Validation**:
 - Trained model evaluated on test set (20% holdout)
 - Metrics: Accuracy, Precision, Recall, F1-Score
-- Typical accuracy: ~99% on training data
+- Typical accuracy: ~99% on training data (not direct measure of real-world performance as bloodpoints are earned during the match and partially reflect the outcome itself)
 - Model training includes gradient clipping and empty/missing value handling, originally had issues as some values are "None" (items, exhaustion perk), but this is now fixed
 
 **API Testing**:
